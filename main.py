@@ -12,7 +12,7 @@ from aiogram.fsm.storage.memory import MemoryStorage
 
 from TelegramGifts import TelegramGifts
 
-BOT_TOKEN = "ВСТАВЬ_НОВЫЙ_ТОКЕН_СЮДА"
+BOT_TOKEN = "9026516953:AAEiPun93Hj1Kzi9sX0GjIJfmfBLngF9noU"
 CHANNEL_ID = -5308300055
 LOG_CHAT_ID = -5545771474
 CHECK_INTERVAL = 300
